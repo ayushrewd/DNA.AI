@@ -1,0 +1,6 @@
+{
+  "name": "DNA.AI - Desktop AI Operating System",
+  "description": "Futuristic Jarvis-level AI Operating System with Face Recognition, Multi-Agent Intelligence, System Control, Floating HUD, and Voice Automation",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
